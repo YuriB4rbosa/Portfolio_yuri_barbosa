@@ -21,7 +21,7 @@ export default function Nav() {
     <header>
       <nav className="wrap">
         <div className="logo">
-          Printf("YuriBarbosa");
+          print("YuriBarbosa")
         </div>
         <div className="navlinks">
           {links.map((l) => (
